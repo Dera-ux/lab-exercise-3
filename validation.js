@@ -5,4 +5,4 @@ function validateName(name) {
   return true;
 }
 
-console.log(validateName("Dera ux"));
+module.exports = validateName;
